@@ -8,5 +8,12 @@ struct Foo<'a>{
 
 * Functions that return a reference are all inlined and removed from the MIR
 
+* All pointers are optimized away
+
+```
+let i = 42;
+let i_ref = &i; // i_ref doesn't exist
+```
+
 
 
