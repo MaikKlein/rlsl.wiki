@@ -12,7 +12,7 @@ struct Foo<'a>{
 
 ```
 let i = 42;
-let i_ref = &i; // i_ref doesn't exist
+let i_ref = &i; // i_ref doesn't exist, and it also has no address
 ```
 
 
