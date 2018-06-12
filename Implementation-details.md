@@ -7,6 +7,9 @@ struct Foo<'a>{
 ```
 
 * Functions that return a reference are all inlined and removed from the MIR
+```
+fn foo(..) -> &Bar{..} // All uses of `foo` will be inlined
+``` 
 
 * All pointers are optimized away
 
